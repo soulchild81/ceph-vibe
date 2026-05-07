@@ -26,5 +26,6 @@
 
 ## 공통
 
+- 팀 논의·채팅 요약은 `docs/chatlogs/`에 날짜별로 남길 수 있다(형식은 `docs/chatlogs/README.md` 참고). 민감·내부만 공유할 내용은 `docs/chatlogs/local/`에 두면 Git에 올라가지 않는다.
 - 이 저장소에는 계정·비밀번호·토큰을 커밋하지 않는다.
 - 로컬 실행 시 JDK 25와 `JAVA_HOME` 정렬, Gradle은 wrapper(`gradle-9.5.0`) 사용을 권장한다.

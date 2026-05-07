@@ -12,6 +12,10 @@ frontend/dist/
 .env.*
 !.env.example
 
+# 팀 대화 기록 — 비공개 파일만 제외(폴더는 .gitkeep 으로 유지)
+docs/chatlogs/local/*
+!docs/chatlogs/local/.gitkeep
+
 # IDE / OS
 *.iml
 .idea/

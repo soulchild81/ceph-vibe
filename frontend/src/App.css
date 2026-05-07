@@ -1,0 +1,84 @@
+/* BaseLayout / ListLayout 계열 — remote-ceph-admin 의 page-container · main-panel 패턴 */
+
+.rca-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #f0f2f5;
+}
+
+.rca-header-bar {
+  background: #fff;
+  border-bottom: 1px solid rgba(5, 5, 5, 0.06);
+  padding: 0 24px;
+}
+
+.rca-header-inner {
+  max-width: 1400px;
+  margin: 0 auto;
+  min-height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.rca-brand {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.rca-eyebrow {
+  margin: 0;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(0, 0, 0, 0.45);
+}
+
+.rca-page-container {
+  flex: 1;
+  padding: 24px;
+}
+
+.rca-main-panel {
+  max-width: 1400px;
+  margin: 0 auto;
+  background: #fff;
+  border-radius: 8px;
+  border: 1px solid rgba(5, 5, 5, 0.06);
+  overflow: hidden;
+}
+
+.rca-panel-header {
+  padding: 16px 24px;
+  border-bottom: 1px solid rgba(5, 5, 5, 0.06);
+  background: #fff;
+}
+
+.rca-panel-body {
+  padding: 24px;
+}
+
+/* Content.vue 계열 — 섹션 타이틀 + 본문 */
+.rca-content-block + .rca-content-block {
+  margin-top: 8px;
+}
+
+.rca-json-pre {
+  margin: 0;
+  padding: 12px;
+  font-size: 12px;
+  line-height: 1.5;
+  overflow: auto;
+  max-height: min(60vh, 480px);
+  background: rgba(0, 0, 0, 0.02);
+  border-radius: 6px;
+  border: 1px solid rgba(5, 5, 5, 0.06);
+  color: rgba(0, 0, 0, 0.65);
+}
+
+.rca-json-pre-lg {
+  max-height: min(70vh, 720px);
+}

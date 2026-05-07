@@ -1,0 +1,13 @@
+# 로컬 전용 예시 — 복사 후 application-local.yml 로 두고 사용 (Git 에 커밋하지 말 것)
+spring:
+  config:
+    activate:
+      on-profile: local
+
+ceph:
+  dashboard:
+    base-url: https://192.168.0.12:8443
+    username: dashboard-user
+    password: change-me
+    insecure-ssl: true
+    api-version: "1.3"

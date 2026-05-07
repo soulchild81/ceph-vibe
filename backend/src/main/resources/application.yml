@@ -1,0 +1,30 @@
+spring:
+  application:
+    name: ceph-vibe-backend
+
+server:
+  port: 8080
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+
+# Ceph Dashboard (ceph-mgr) — 클러스터 mgr 노드 (ceph mgr services 로 포트 확인 가능)
+ceph:
+  dashboard:
+    base-url: ${CEPH_DASHBOARD_BASE_URL:https://192.168.0.12:8443}
+    username: ${CEPH_DASHBOARD_USERNAME:}
+    password: ${CEPH_DASHBOARD_PASSWORD:}
+    insecure-ssl: ${CEPH_DASHBOARD_INSECURE_SSL:true}
+    api-version: "1.3"
+
+app:
+  cors:
+    allowed-origins: http://localhost:5173,http://127.0.0.1:5173
+
+logging:
+  level:
+    root: INFO
+    com.okestro.cephvibe: DEBUG

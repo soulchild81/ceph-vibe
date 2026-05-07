@@ -1,0 +1,20 @@
+# Gradle / Java
+backend/.gradle/
+backend/build/
+
+# Node / Vite
+frontend/node_modules/
+frontend/dist/
+
+# Local secrets — 복사해서 쓰는 로컬 설정
+**/application-local.yml
+.env
+.env.*
+!.env.example
+
+# IDE / OS
+*.iml
+.idea/
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
